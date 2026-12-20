@@ -1,0 +1,31 @@
+# rsg-reputation
+
+> **For FiveM for GTA V Enhanced only.** Not tested on a live server.
+
+A player reputation system. Every character has a standing in four tracks (Citizen, Trader, Street, Law). Points decide a level from Despised to Legendary, levels unlock perks that other scripts can check, and the screen shows your standing, history and the leaderboard.
+
+- Type **/reputation** to open your standing: points, level, progress to the next level, perks and your latest changes.
+- **Commend** a player standing near you with **/commend <id>** (or hold the target key on them and choose "Commend") to give them a little Citizen reputation. Limits stop farming: 3 people a day, the same person once a day.
+- Online time earns a little Citizen reputation. Points slowly drift back towards zero (good names fade if not kept up, bad names are forgotten).
+- Staff: **/repadd**, **/repset**, **/represet** and **/repcheck** (permission `rsg.admin`).
+- Other scripts give or take reputation with the server exports (see DOCS.md), for example `exports['rsg-reputation']:Add(src, 'business', 5, 'delivery')`.
+
+## Install
+1. Requires rsg-core and oxmysql. Add `ensure rsg-reputation` to server.cfg after them.
+2. The tables `rsg_reputation` and `rsg_reputation_log` are created automatically on start. To import them by hand, use `sql/rsg-reputation.sql`.
+3. Edit `shared/config.lua` for tracks, levels, perks, daily limits, decay, playtime, commendations and logging.
+
+Language: `setr rsg_locale "en"` (en, de, el, es, fr, ja, nl, pl, pt-br, ro).
+
+See DOCS.md for details.
+
+## Discord log
+Uses the shared webhook system of rsg-core, channel `reputation`. Set `set rsg_webhook_reputation "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Nothing is sent until a webhook is set.
+Logged: a track reaching a new level (`Config.LogLevelChanges`), any single change of at least `Config.LogMin` points (alert level from `Config.LogAlert`), commendations (`Config.LogCommend`) and staff commands (`Config.LogAdmin`, also written to `rsg_admin_logs`).
+
+## Target
+With rsg-target running, hold the target key (Left Alt), aim at another player and choose "Commend". `/commend <id>` always works.
+
+## Support
+- https://buymeacoffee.com/rexshack
+- https://rexshack.tebex.store

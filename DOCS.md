@@ -1,0 +1,79 @@
+# rsg-reputation documentation
+
+> **For FiveM for GTA V Enhanced only.** Nothing here has been tested in game.
+
+## Overview
+Reputation is a number of points per character and track. The server owns it: the screen only reads, and every change comes from a server export, a staff command or a commendation. Players never send points.
+
+## Requirements
+rsg-core (callbacks, locale, character data, logging) and oxmysql. rsg-target and rsg-anticheat are optional.
+
+## Tracks and levels
+- `Config.Tracks`: `citizen`, `business`, `street`, `law` by default. Each has an `icon`, a `leaderboard` flag and `decay = { fall, heal }`. Add a track by adding an entry and the locale keys `track_<id>` and `track_<id>_desc` in all 10 files.
+- Points are clamped to `-Config.MaxPoints .. Config.MaxPoints` (5000).
+- `Config.Levels`: level numbers -3 to 5 with the points where each starts (-5000, -1000, -500, -100 (level 0, where everyone starts, up to 99), 100, 300, 700, 1500, 3000). Titles are the locale keys `level_<n>` (`level_n1` for -1).
+- The levels of a player are also published in the state bag `rsg_rep` (`{ citizen = 1, business = 0, ... }`) so client scripts can read them.
+
+## Perks
+`Config.Perks[name] = { track, level }`. A perk is a named yes/no that other scripts check with `HasPerk`; this resource does not give anything itself. The label is the locale key `perk_<name>`. Defaults: `blackmarket` (street 2), `trader` (business 2), `hero` (citizen 3), `deputy` (law 2).
+
+## Server exports
+All take the server id except `AddByCitizenId`. Tracks are validated; a player without a loaded character gets `nil` or `false`.
+| Export | Returns |
+| --- | --- |
+| `Get(src, track)` | points |
+| `GetLevel(src, track)` | level number |
+| `HasLevel(src, track, minLevel)` | true when the level is at least `minLevel` |
+| `GetAll(src)` | `{ track = { points, level } }` |
+| `HasPerk(src, name)` | true when the perk's level is reached |
+| `Add(src, track, amount, reason, by)` | the change that was applied, and the new points |
+| `Remove(src, track, amount, reason, by)` | likewise (amount is a positive number) |
+| `Set(src, track, points, reason, by)` | true; not limited by the daily budget, for staff tools |
+| `AddByCitizenId(citizenid, track, amount, reason, by)` | works on an offline character too (uses the live copy when online) |
+
+`reason` is a short word that is stored and shown in the history (the locale key `reason_<reason>` is used when it exists). `by` defaults to the calling resource.
+
+Event: `rsg-reputation:server:levelChanged (src, track, newLevel, oldLevel)`.
+
+### Limits on Add and Remove
+One call changes a track by at most `Config.MaxChange` (100). A character can gain at most `Config.DailyGain` and lose at most `Config.DailyLoss` (250 each) per track in 24 hours; a change is cut down to what is left of the budget. Staff commands and `Set` are never limited. The budget is rebuilt from `rsg_reputation_log` when the character loads, so a restart does not reset it.
+
+## Commendations
+`Config.Commend` (`/commend <id>` and the target menu). The server checks that both characters are loaded, that they are not the same person, that they are within `distance` metres (from server-side positions; a request from too far away is reported to rsg-anticheat as `reputation_commend`), the cooldown, `perDay` and `pairHours`. The limits count `actor` in `rsg_reputation_log`, so they survive restarts. Even when the receiver has reached the daily budget the commendation is recorded, so it still counts against the giver.
+
+## Time well spent
+`Config.Playtime`: every `minutes` online gives `amount` points in the track (reason `playtime`, under the daily limits).
+
+## Decay
+`Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
+
+## Screen
+`/reputation` (`Config.Command`, optional key `Config.OpenKey`). Standing (cards with level, points and progress, then perks), History (`Config.HistoryRows`), Leaderboard (tracks with `leaderboard = true`, cached for `Config.Leaderboard.cacheSeconds`). Gains show a `+`, losses a `-` and use teal and orange, never colour alone. Push-to-talk keeps working while it is open.
+
+## Staff commands
+Permission `Config.Ace` (`rsg.admin`; the server console always works).
+- `/repadd <id> <track> <amount>`: add or take (negative) points.
+- `/repset <id> <track> <points>`: set points.
+- `/represet <id> [track]`: reset one track or all.
+- `/repcheck <id>`: show all tracks.
+Each change is written to `rsg_admin_logs` and the Discord channel (`Config.LogAdmin`).
+
+## Database
+`rsg_reputation (citizenid, track, points, name, decayed, updated)` and `rsg_reputation_log (id, citizenid, track, delta, points_after, reason, source, actor, capped, created)`. Created on start; `sql/rsg-reputation.sql` is the manual import (also run by the txAdminRecipe). History older than `Config.HistoryKeepDays` is deleted on start. Rows are deleted when a character is deleted (`rsg-core:server:characterDeleted`).
+
+## Security
+- Every change happens on the server; the NUI callbacks only open the screen and read the leaderboard (server callbacks are rate limited by rsg-core).
+- Track names, amounts and ids are validated; changes are clamped; the daily budget is reserved before the database write so two calls at once cannot both pass.
+- Per-player state is cleared on `playerDropped` and `rsg-core:server:playerUnloaded` (Enhanced reuses server ids).
+
+## Discord log
+Channel `reputation`: `set rsg_webhook_reputation "..."`. Events: `level`, `change` (at least `Config.LogMin`), `commend`, and the staff actions `reputation:add`, `reputation:set`, `reputation:reset`. Switches: `Config.LogLevelChanges`, `Config.LogMin`, `Config.LogAlert`, `Config.LogCommend`, `Config.LogAdmin`.
+
+## Known limitations
+- Untested in game. The rsg-target player option assumes `onSelect` receives the targeted ped as `data.entity`.
+- The leaderboard shows the character name stored with the points; names of characters that never logged in since the resource was added are empty.
+- No other resource gives reputation yet: wire them with `Add` and `Remove`.
+
+## Support
+- https://buymeacoffee.com/rexshack
+- https://rexshack.tebex.store
