@@ -103,11 +103,11 @@ local function notifyChange(src, track, applied, before, after)
     local lb, la = levelAt(before).level, levelAt(after).level
     local title = L(levelKey(la))
     if la > lb then
-        TriggerClientEvent('rsg-core:client:notify', src, L('rep_up', L('track_' .. track), title))
+        exports['rsg-core']:Notify(src, { description = L('rep_up', L('track_' .. track), title), type = 'success', icon = 'star' })
     elseif la < lb then
-        TriggerClientEvent('rsg-core:client:notify', src, L('rep_down', L('track_' .. track), title))
+        exports['rsg-core']:Notify(src, { description = L('rep_down', L('track_' .. track), title), type = 'warn', icon = 'star' })
     elseif math.abs(applied) >= Config.NotifyMin then
-        TriggerClientEvent('rsg-core:client:notify', src, L('rep_changed', L('track_' .. track), (applied > 0 and '+' or '') .. applied))
+        exports['rsg-core']:Notify(src, { description = L('rep_changed', L('track_' .. track), (applied > 0 and '+' or '') .. applied), type = 'info', icon = 'star' })
     end
 end
 
@@ -307,7 +307,7 @@ local function commend(src, targetId)
         MySQL.insert('INSERT INTO rsg_reputation_log (citizenid, track, delta, points_after, reason, source, actor, capped, created) VALUES (?, ?, 0, ?, ?, ?, ?, 1, ?)',
             { tc.cid, cm.track, tc.points[cm.track] or 0, 'commend', 'commend', c.cid, t })
     end
-    TriggerClientEvent('rsg-core:client:notify', targetId, L('commended_you'))
+    exports['rsg-core']:Notify(targetId, { description = L('commended_you'), type = 'success', icon = 'heart' })
     if Config.LogCommend then
         core:Log('reputation', 'commend', { src = src, target = targetId, title = 'Commendation', level = 'info', fields = {
             { name = 'From', value = c.name }, { name = 'To', value = tc.name }, { name = 'Points', value = tostring(applied) } } })
@@ -317,7 +317,7 @@ end
 
 Callback.register('commend', function(src, targetId)
     local res = commend(src, targetId)
-    if res and res.ok then TriggerClientEvent('rsg-core:client:notify', src, L('commended', res.name)) end
+    if res and res.ok then exports['rsg-core']:Notify(src, { description = L('commended', res.name), type = 'success', icon = 'heart' }) end
     return res
 end)
 
@@ -392,7 +392,7 @@ end)
 
 ---------------------------------------------------------------- staff commands
 local function say(src, msg)
-    if src == 0 then print('[rsg-reputation] ' .. msg) else TriggerClientEvent('rsg-core:client:notify', src, msg) end
+    if src == 0 then print('[rsg-reputation] ' .. msg) else exports['rsg-core']:Notify(src, msg, 'info') end
 end
 local function allowed(src) return src == 0 or IsPlayerAceAllowed(src, Config.Ace) end
 local function auditAdmin(src, action, target, details)

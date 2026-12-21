@@ -1,7 +1,7 @@
 local labels = LocaleTable()
 local isOpen = false
 
-local function notify(msg) exports['rsg-core']:Notify(msg) end
+local function notify(msg, kind, icon) exports['rsg-core']:Notify({ description = msg, type = kind, icon = icon }) end
 
 ---------------------------------------------------------------- screen
 -- Keeps push-to-talk working while the screen has the mouse: the game ignores every other control meanwhile.
@@ -27,7 +27,7 @@ local function open()
     if isOpen then return end
     local res = Callback.await('open')
     if not res or not res.ok then
-        notify(L(res and res.err or 'err_generic'))
+        notify(L(res and res.err or 'err_generic'), 'error')
         return
     end
     isOpen = true
@@ -54,13 +54,13 @@ end
 ---------------------------------------------------------------- commend
 local function commend(serverId)
     local res = Callback.await('commend', serverId)
-    if not res or not res.ok then notify(L(res and res.err or 'err_generic')) end
+    if not res or not res.ok then notify(L(res and res.err or 'err_generic'), 'error') end
 end
 
 RegisterCommand('commend', function(_, args)
     if not Config.Commend.enabled then return end
     local id = math.tointeger(tonumber(args[1]))
-    if not id then return notify(L('commend_usage')) end
+    if not id then return notify(L('commend_usage'), 'warn') end
     commend(id)
 end, false)
 TriggerEvent('chat:addSuggestion', '/commend', L('cmd_commend'), { { name = 'id', help = L('cmd_commend_id') } })
