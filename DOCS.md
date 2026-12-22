@@ -59,6 +59,14 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 ## Crime
 A finished raid in rsg-stashhouse gives 5 `street` points and takes 5 `citizen` points (`Config.Reputation` there). Reason: `crime_stashhouse`.
 
+A finished robbery in rsg-storerobbery gives 2 `street` points and takes 2 `citizen` points (`Config.Reputation` there). Reason: `crime_storerobbery`.
+
+The first deal with each dealer a day in rsg-streetdealer gives 2 `street` points and takes 2 `citizen` points (`Config.Reputation` there). Reason: `crime_streetdealer`.
+
+A finished robbery in rsg-securityvan gives 5 `street` points and takes 5 `citizen` points (`Config.Reputation` there). Reason: `crime_securityvan`.
+
+A car handed in with rsg-cartheft gives 3 `street` points and takes 3 `citizen` points (`Config.Reputation` there). Reason: `crime_cartheft`. Its premium cars need `street` level 1.
+
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
 
