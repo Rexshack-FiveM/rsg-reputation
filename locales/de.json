@@ -40,6 +40,7 @@
   "reason_job_taxi": "Taxifahrten",
   "reason_job_pizza": "Pizzalieferungen",
   "reason_job_tow": "Abschleppdienst",
+  "reason_job_salvage": "Bergungstauchen",
   "reason_job_bar": "Arbeit für eine Bar",
   "rep_up": "Dein Ansehen bei %s ist gestiegen: %s",
   "rep_down": "Dein Ansehen bei %s ist gesunken: %s",

@@ -40,6 +40,7 @@
   "reason_job_taxi": "Praca taksówkarza",
   "reason_job_pizza": "Dostawy pizzy",
   "reason_job_tow": "Praca lawetą",
+  "reason_job_salvage": "Nurkowanie wrakowe",
   "reason_job_bar": "Praca dla baru",
   "rep_up": "Twoja pozycja (%s) wzrosła: %s",
   "rep_down": "Twoja pozycja (%s) spadła: %s",

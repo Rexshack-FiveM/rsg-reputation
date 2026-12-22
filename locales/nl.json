@@ -40,6 +40,7 @@
   "reason_job_taxi": "Taxiritten",
   "reason_job_pizza": "Pizzabezorging",
   "reason_job_tow": "Sleepdienst",
+  "reason_job_salvage": "Bergingsduiken",
   "reason_job_bar": "Werk voor een bar",
   "rep_up": "Je aanzien bij %s is gestegen: %s",
   "rep_down": "Je aanzien bij %s is gedaald: %s",

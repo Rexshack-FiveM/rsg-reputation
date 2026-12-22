@@ -51,6 +51,7 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-taxi | 2 per fare or phone booking | `job_taxi` |
 | rsg-pizza | 1 per pizza, 2 extra for a load delivered hot | `job_pizza` |
 | rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
+| rsg-salvage | 3 per load sold, 1 extra for a full load | `job_salvage` |
 | rsg-business | 3 per supply run, 1 extra when careful, 2 for stopping a robbery or attack. Goes to the `business` track | `job_bar` |
 
 ## Decay
