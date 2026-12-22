@@ -49,6 +49,7 @@
   "reason_crime_streetdealer": "Drugs verkocht",
   "reason_crime_securityvan": "Overval op geldwagen",
   "reason_crime_cartheft": "Autodiefstal op bestelling",
+  "reason_crime_casinoheist": "Casino-overval",
   "rep_up": "Je aanzien bij %s is gestegen: %s",
   "rep_down": "Je aanzien bij %s is gedaald: %s",
   "rep_changed": "%s: %s",

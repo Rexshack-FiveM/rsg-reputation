@@ -49,6 +49,7 @@
   "reason_crime_streetdealer": "Drogenverkauf",
   "reason_crime_securityvan": "Überfall auf Geldtransporter",
   "reason_crime_cartheft": "Autodiebstahl auf Bestellung",
+  "reason_crime_casinoheist": "Casinoraub",
   "rep_up": "Dein Ansehen bei %s ist gestiegen: %s",
   "rep_down": "Dein Ansehen bei %s ist gesunken: %s",
   "rep_changed": "%s: %s",

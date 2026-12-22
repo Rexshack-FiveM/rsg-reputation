@@ -49,6 +49,7 @@
   "reason_crime_streetdealer": "Venda de drogas",
   "reason_crime_securityvan": "Assalto a carro-forte",
   "reason_crime_cartheft": "Roubo de carros por encomenda",
+  "reason_crime_casinoheist": "Golpe ao cassino",
   "rep_up": "Sua posição em %s subiu: %s",
   "rep_down": "Sua posição em %s caiu: %s",
   "rep_changed": "%s: %s",
