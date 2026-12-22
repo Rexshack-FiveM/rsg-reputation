@@ -44,6 +44,14 @@ One call changes a track by at most `Config.MaxChange` (100). A character can ga
 ## Time well spent
 `Config.Playtime`: every `minutes` online gives `amount` points in the track (reason `playtime`, under the daily limits).
 
+## Honest work
+The player jobs give Citizen points when a piece of work is finished and paid. The amounts are set in each job's own config:
+| Job | Points | Reason |
+| --- | --- | --- |
+| rsg-taxi | 2 per fare or phone booking | `job_taxi` |
+| rsg-pizza | 1 per pizza, 2 extra for a load delivered hot | `job_pizza` |
+| rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
+
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
 
@@ -72,7 +80,7 @@ Channel `reputation`: `set rsg_webhook_reputation "..."`. Events: `level`, `chan
 ## Known limitations
 - Untested in game. The rsg-target player option assumes `onSelect` receives the targeted ped as `data.entity`.
 - The leaderboard shows the character name stored with the points; names of characters that never logged in since the resource was added are empty.
-- No other resource gives reputation yet: wire them with `Add` and `Remove`.
+- Only the jobs below give reputation so far. Wire other resources with `Add` and `Remove`.
 
 ## Support
 - https://buymeacoffee.com/rexshack
