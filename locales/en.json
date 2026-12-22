@@ -42,6 +42,7 @@
   "reason_job_tow": "Tow truck work",
   "reason_job_salvage": "Salvage diving",
   "reason_job_bar": "Work for a bar",
+  "reason_crime_stashhouse": "Stash house raid",
   "rep_up": "Your %s standing rose: %s",
   "rep_down": "Your %s standing fell: %s",
   "rep_changed": "%s: %s",

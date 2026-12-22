@@ -54,6 +54,9 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-salvage | 3 per load sold, 1 extra for a full load | `job_salvage` |
 | rsg-business | 3 per supply run, 1 extra when careful, 2 for stopping a robbery or attack. Goes to the `business` track | `job_bar` |
 
+## Crime
+A finished raid in rsg-stashhouse gives 5 `street` points and takes 5 `citizen` points (`Config.Reputation` there). Reason: `crime_stashhouse`.
+
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
 

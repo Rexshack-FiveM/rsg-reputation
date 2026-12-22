@@ -42,6 +42,7 @@
   "reason_job_tow": "Abschleppdienst",
   "reason_job_salvage": "Bergungstauchen",
   "reason_job_bar": "Arbeit für eine Bar",
+  "reason_crime_stashhouse": "Überfall auf ein Drogenversteck",
   "rep_up": "Dein Ansehen bei %s ist gestiegen: %s",
   "rep_down": "Dein Ansehen bei %s ist gesunken: %s",
   "rep_changed": "%s: %s",
