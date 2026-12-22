@@ -65,6 +65,7 @@ local function loadPlayer(src, data)
         local w = c.window[row.track]
         w[#w + 1] = { t = row.created, d = row.delta }
     end
+    if core:GetCitizenId(src) ~= cid then return end -- left while the database answered
     Cache[src] = c
     MySQL.update('UPDATE rsg_reputation SET name = ? WHERE citizenid = ?', { name, cid })
     publish(src)
@@ -111,7 +112,7 @@ local function notifyChange(src, track, applied, before, after)
     end
 end
 
-local function discord(c, src, track, applied, after, reason, by, extra)
+local function discord(src, track, applied, after, reason, by, extra)
     local big = math.abs(applied) >= Config.LogMin
     if not big and not extra then return end
     core:Log('reputation', extra or 'change', {
@@ -164,9 +165,9 @@ local function change(src, track, amount, reason, by, uncapped, actor)
     local lb, la = levelAt(before).level, levelAt(after).level
     if la ~= lb then
         TriggerEvent('rsg-reputation:server:levelChanged', src, track, la, lb)
-        if Config.LogLevelChanges then discord(c, src, track, applied, after, reason, by, 'level') end
+        if Config.LogLevelChanges then discord(src, track, applied, after, reason, by, 'level') end
     end
-    discord(c, src, track, applied, after, reason, by, nil)
+    discord(src, track, applied, after, reason, by)
     return applied, after
 end
 

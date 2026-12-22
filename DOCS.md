@@ -87,6 +87,10 @@ Channel `reputation`: `set rsg_webhook_reputation "..."`. Events: `level`, `chan
 - The leaderboard shows the character name stored with the points; names of characters that never logged in since the resource was added are empty.
 - Only the jobs below give reputation so far. Wire other resources with `Add` and `Remove`.
 
+## 1.2.4: fixes
+
+- A player who leaves while their reputation loads no longer stays in memory under a server id that is used again.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

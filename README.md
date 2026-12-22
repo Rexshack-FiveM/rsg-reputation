@@ -28,6 +28,10 @@ Logged: a track reaching a new level (`Config.LogLevelChanges`), any single chan
 ## Target
 With rsg-target running, hold the target key (Left Alt), aim at another player and choose "Commend". `/commend <id>` always works.
 
+## 1.2.4: fixes
+
+- A player who leaves while their reputation loads no longer stays in memory under a server id that is used again.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
