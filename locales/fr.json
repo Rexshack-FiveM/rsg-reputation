@@ -40,6 +40,7 @@
   "reason_job_taxi": "Courses de taxi",
   "reason_job_pizza": "Livraisons de pizzas",
   "reason_job_tow": "Dépannage",
+  "reason_job_bar": "Travail pour un bar",
   "rep_up": "Votre statut de %s a monté : %s",
   "rep_down": "Votre statut de %s a baissé : %s",
   "rep_changed": "%s : %s",

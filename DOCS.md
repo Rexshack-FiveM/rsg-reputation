@@ -51,6 +51,7 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-taxi | 2 per fare or phone booking | `job_taxi` |
 | rsg-pizza | 1 per pizza, 2 extra for a load delivered hot | `job_pizza` |
 | rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
+| rsg-business | 3 per supply run, 1 extra when careful, 2 for stopping a robbery or attack. Goes to the `business` track | `job_bar` |
 
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.

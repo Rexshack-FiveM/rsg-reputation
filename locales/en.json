@@ -40,6 +40,7 @@
   "reason_job_taxi": "Taxi work",
   "reason_job_pizza": "Pizza deliveries",
   "reason_job_tow": "Tow truck work",
+  "reason_job_bar": "Work for a bar",
   "rep_up": "Your %s standing rose: %s",
   "rep_down": "Your %s standing fell: %s",
   "rep_changed": "%s: %s",

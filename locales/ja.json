@@ -40,6 +40,7 @@
   "reason_job_taxi": "タクシーの仕事",
   "reason_job_pizza": "ピザの配達",
   "reason_job_tow": "レッカーの仕事",
+  "reason_job_bar": "バーの仕事",
   "rep_up": "%sの評価が上がりました: %s",
   "rep_down": "%sの評価が下がりました: %s",
   "rep_changed": "%s: %s",
