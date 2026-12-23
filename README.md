@@ -32,6 +32,10 @@ With rsg-target running, hold the target key (Left Alt), aim at another player a
 
 - A player who leaves while their reputation loads no longer stays in memory under a server id that is used again.
 
+## 1.2.14: fixes
+
+- Code cleaned up.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

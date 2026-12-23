@@ -172,17 +172,15 @@ local function change(src, track, amount, reason, by, uncapped, actor)
 end
 
 ---------------------------------------------------------------- exports
-local function onlineOr(src) return Cache[src] end
-
-exports('Get', function(src, track) local c = onlineOr(src) return c and trackById[track] and (c.points[track] or 0) or nil end)
-exports('GetLevel', function(src, track) local c = onlineOr(src) if not c or not trackById[track] then return nil end return levelAt(c.points[track] or 0).level end)
+exports('Get', function(src, track) local c = Cache[src] return c and trackById[track] and (c.points[track] or 0) or nil end)
+exports('GetLevel', function(src, track) local c = Cache[src] if not c or not trackById[track] then return nil end return levelAt(c.points[track] or 0).level end)
 exports('HasLevel', function(src, track, minLevel)
-    local c = onlineOr(src)
+    local c = Cache[src]
     if not c or not trackById[track] or type(minLevel) ~= 'number' then return false end
     return levelAt(c.points[track] or 0).level >= minLevel
 end)
 exports('GetAll', function(src)
-    local c = onlineOr(src)
+    local c = Cache[src]
     if not c then return nil end
     local out = {}
     for _, id in ipairs(trackList) do local p = c.points[id] or 0 out[id] = { points = p, level = levelAt(p).level } end
@@ -190,7 +188,7 @@ exports('GetAll', function(src)
 end)
 exports('HasPerk', function(src, name)
     local perk = Config.Perks[name]
-    local c = onlineOr(src)
+    local c = Cache[src]
     if not perk or not c then return false end
     return levelAt(c.points[perk.track] or 0).level >= perk.level
 end)
@@ -202,7 +200,7 @@ exports('Remove', function(src, track, amount, reason, by)
 end)
 -- Set is for staff tools; it is not limited by the daily budget.
 exports('Set', function(src, track, points, reason, by)
-    local c = onlineOr(src)
+    local c = Cache[src]
     points = math.tointeger(points)
     if not c or not trackById[track] or not points then return false end
     change(src, track, clamp(points, -Config.MaxPoints, Config.MaxPoints) - (c.points[track] or 0), reason or 'admin', by, true)
