@@ -69,6 +69,8 @@ A car handed in with rsg-cartheft gives 3 `street` points and takes 3 `citizen` 
 
 Everybody who is paid for a heist with rsg-casinoheist gets 15 `street` points and loses 15 `citizen` points (`Config.Reputation` there). Reason: `crime_casinoheist`. The leader needs `street` level 1.
 
+Everybody who is paid for jewels with rsg-jewelheist gets 8 `street` points and loses 8 `citizen` points (`Config.Reputation` there). Reason: `crime_jewelheist`.
+
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
 
