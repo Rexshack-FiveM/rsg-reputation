@@ -51,6 +51,7 @@
   "reason_crime_cartheft": "Kradzież auta na zamówienie",
   "reason_crime_casinoheist": "Skok na kasyno",
   "reason_crime_jewelheist": "Skok na jubilera",
+  "reason_crime_paletoheist": "Napad na bank w Paleto Bay",
   "rep_up": "Twoja pozycja (%s) wzrosła: %s",
   "rep_down": "Twoja pozycja (%s) spadła: %s",
   "rep_changed": "%s: %s",

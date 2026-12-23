@@ -51,6 +51,7 @@
   "reason_crime_cartheft": "Κλοπή αυτοκινήτου κατά παραγγελία",
   "reason_crime_casinoheist": "Ληστεία καζίνο",
   "reason_crime_jewelheist": "Ληστεία κοσμηματοπωλείου",
+  "reason_crime_paletoheist": "Ληστεία τράπεζας στο Paleto Bay",
   "rep_up": "Η θέση σου (%s) ανέβηκε: %s",
   "rep_down": "Η θέση σου (%s) έπεσε: %s",
   "rep_changed": "%s: %s",

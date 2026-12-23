@@ -71,6 +71,8 @@ Everybody who is paid for a heist with rsg-casinoheist gets 15 `street` points a
 
 Everybody who is paid for jewels with rsg-jewelheist gets 8 `street` points and loses 8 `citizen` points (`Config.Reputation` there). Reason: `crime_jewelheist`.
 
+Everybody who is paid for the Paleto Bay bank heist (rsg-paletoheist) gets 10 `street` points and loses 10 `citizen` points, once per heist (`Config.Reputation` there). Reason: `crime_paletoheist`.
+
 ## Decay
 `Config.Decay` (`Days`, `CheckMinutes`) and `decay = { fall, heal }` per track. Every `Days` days, positive points fall by `fall` and negative points rise by `heal`, never past zero. Whole missed periods are applied together, based on the `decayed` column; the clock of a row starts when it first leaves zero. Online players are refreshed after each pass.
 

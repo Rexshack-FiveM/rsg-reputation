@@ -51,6 +51,7 @@
   "reason_crime_cartheft": "Autodiebstahl auf Bestellung",
   "reason_crime_casinoheist": "Casinoraub",
   "reason_crime_jewelheist": "Juwelierraub",
+  "reason_crime_paletoheist": "Bankraub in Paleto Bay",
   "rep_up": "Dein Ansehen bei %s ist gestiegen: %s",
   "rep_down": "Dein Ansehen bei %s ist gesunken: %s",
   "rep_changed": "%s: %s",

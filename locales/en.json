@@ -51,6 +51,7 @@
   "reason_crime_cartheft": "Car theft to order",
   "reason_crime_casinoheist": "Casino heist",
   "reason_crime_jewelheist": "Jewel store heist",
+  "reason_crime_paletoheist": "Paleto Bay bank heist",
   "rep_up": "Your %s standing rose: %s",
   "rep_down": "Your %s standing fell: %s",
   "rep_changed": "%s: %s",

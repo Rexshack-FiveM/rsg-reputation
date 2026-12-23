@@ -51,6 +51,7 @@
   "reason_crime_cartheft": "Autodiefstal op bestelling",
   "reason_crime_casinoheist": "Casino-overval",
   "reason_crime_jewelheist": "Juwelenroof",
+  "reason_crime_paletoheist": "Bankoverval in Paleto Bay",
   "rep_up": "Je aanzien bij %s is gestegen: %s",
   "rep_down": "Je aanzien bij %s is gedaald: %s",
   "rep_changed": "%s: %s",
