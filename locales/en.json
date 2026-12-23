@@ -43,6 +43,7 @@
   "reason_job_salvage": "Salvage diving",
   "reason_job_garbage": "Garbage collection",
   "reason_job_medic": "Medic work",
+  "reason_job_mechanic": "Mechanic work",
   "reason_job_bar": "Work for a bar",
   "reason_crime_stashhouse": "Stash house raid",
   "reason_crime_storerobbery": "Store robbery",
