@@ -55,6 +55,7 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-garbage | 3 per round, 1 extra when at least 90% was sorted right | `job_garbage` |
 | rsg-medic | 3 per revived player | `job_medic` |
 | rsg-mechanic | 3 per player's car or workshop car, 2 per breakdown | `job_mechanic` |
+| rsg-realestate | 3 per home sold or rented out, also to an AI client; 1 per other viewing | `job_realestate` |
 | rsg-police | 3 per callout or player sent to prison, in the `citizen` and `law` tracks | `job_police` |
 | rsg-business | 3 per supply run, 1 extra when careful, 2 for stopping a robbery or attack. Goes to the `business` track | `job_bar` |
 
