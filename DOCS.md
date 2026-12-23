@@ -66,6 +66,8 @@ A finished robbery in rsg-storerobbery gives 2 `street` points and takes 2 `citi
 
 The first deal with each dealer a day in rsg-streetdealer gives 2 `street` points and takes 2 `citizen` points (`Config.Reputation` there). Reason: `crime_streetdealer`.
 
+Every 9 beds of weed somebody cuts in rsg-drugs give 2 `street` points and take 2 `citizen` points (`Config.Reputation` there). Reason: `crime_drugs`.
+
 A finished robbery in rsg-securityvan gives 5 `street` points and takes 5 `citizen` points (`Config.Reputation` there). Reason: `crime_securityvan`.
 
 A car handed in with rsg-cartheft gives 3 `street` points and takes 3 `citizen` points (`Config.Reputation` there). Reason: `crime_cartheft`. Its premium cars need `street` level 1.
