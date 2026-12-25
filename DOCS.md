@@ -119,9 +119,21 @@ Channel `reputation`: `set rsg_webhook_reputation "..."`. Events: `level`, `chan
 ## 1.2.20: hunting
 An animal skinned with a licence in rsg-hunting gives 1 `citizen` point, a perfect hide 1 more. Reason: `job_hunting`. Without a licence it takes 2 `citizen` points and gives 1 `street` point. Reason: `crime_poaching`. Set in `Config.Reputation` there.
 
+## 1.2.21: chop shop
+A car taken apart completely in rsg-chopshop gives 3 `street` points and takes 3 `citizen` points (`Config.Reputation` there). Reason: `crime_chopshop`.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
 
 ## Notifications (1.1.0)
 Messages to the player now use rsg-core's notification system (needs rsg-core 2.11.0 or newer): each one has a type (info, success, warning or error) and, where it helps, an icon, and players can review them with `/notifications` or silence the quiet ones with `/dnd`. No settings or behaviour changed.
+
+## 1.2.22: weapons plant
+A delivery for rsg-weaponplant gives 2 `citizen` points (`job_weaponplant`). Robbing its van gives 3 `street` points and takes 3 `citizen` points, once for each van (`crime_weaponrun`). Set in `Config.Reputation` there.
+
+## 1.2.23: import and export company
+A finished trip for rsg-importexport gives 2 `citizen` points (`job_importexport`), at most once every 10 minutes. Set in `Config.Reputation` there.
+
+## 1.2.24: fixes
+- A key bound to the reputation page no longer opens it while you type on another page.

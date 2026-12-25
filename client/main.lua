@@ -44,7 +44,7 @@ RegisterNUICallback('board', function(data, cb)
 end)
 
 if Config.Command then
-    RegisterCommand(Config.Command, function() if isOpen then close() else open() end end, false)
+    RegisterCommand(Config.Command, function() if isOpen then close() elseif not IsNuiFocused() then open() end end, false)
     TriggerEvent('chat:addSuggestion', '/' .. Config.Command, L('cmd_open'))
 end
 if Config.OpenKey then

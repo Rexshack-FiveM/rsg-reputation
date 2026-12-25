@@ -7,7 +7,7 @@ A player reputation system. Every character has a standing in four tracks (Citiz
 - Type **/reputation** to open your standing: points, level, progress to the next level, perks and your latest changes.
 - **Commend** a player standing near you with **/commend <id>** (or hold the target key on them and choose "Commend") to give them a little Citizen reputation. Limits stop farming: 3 people a day, the same person once a day.
 - Honest work earns Citizen reputation: taxi fares, pizza deliveries, towed cars, salvage dives, garbage rounds, revived players, repaired cars, sold homes, licensed hunting (rsg-hunting) and police work (which also counts for the law track) (rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-realestate, rsg-police). Work for a player owned bar earns reputation in the business track (rsg-business).
-- Crime raises Street reputation and costs Citizen reputation: stash house raids (rsg-stashhouse), store robberies (rsg-storerobbery), security vans (rsg-securityvan), cars stolen to order (rsg-cartheft), the casino heist (rsg-casinoheist), the jewel store heist (rsg-jewelheist), the Paleto Bay bank heist (rsg-paletoheist), making drugs (rsg-drugs) selling to street dealers (rsg-streetdealer) and poaching (rsg-hunting).
+- Crime raises Street reputation and costs Citizen reputation: stash house raids (rsg-stashhouse), store robberies (rsg-storerobbery), security vans (rsg-securityvan), cars stolen to order (rsg-cartheft), cars taken apart in the chop shop (rsg-chopshop), the casino heist (rsg-casinoheist), the jewel store heist (rsg-jewelheist), the Paleto Bay bank heist (rsg-paletoheist), making drugs (rsg-drugs) selling to street dealers (rsg-streetdealer) and poaching (rsg-hunting).
 - Online time earns a little Citizen reputation. Points slowly drift back towards zero (good names fade if not kept up, bad names are forgotten).
 - Staff: **/repadd**, **/repset**, **/represet** and **/repcheck** (permission `rsg.admin`).
 - Other scripts give or take reputation with the server exports (see DOCS.md), for example `exports['rsg-reputation']:Add(src, 'business', 5, 'delivery')`.
@@ -42,3 +42,6 @@ With rsg-target running, hold the target key (Left Alt), aim at another player a
 
 ## Notifications (1.1.0)
 Messages to the player now use rsg-core's notification system (needs rsg-core 2.11.0 or newer): each one has a type (info, success, warning or error) and, where it helps, an icon, and players can review them with `/notifications` or silence the quiet ones with `/dnd`. No settings or behaviour changed.
+
+## 1.2.24: fixes
+- A key bound to the reputation page no longer opens it while you type on another page.
