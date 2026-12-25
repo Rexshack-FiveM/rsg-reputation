@@ -116,6 +116,9 @@ Channel `reputation`: `set rsg_webhook_reputation "..."`. Events: `level`, `chan
 
 - Code cleaned up.
 
+## 1.2.20: hunting
+An animal skinned with a licence in rsg-hunting gives 1 `citizen` point, a perfect hide 1 more. Reason: `job_hunting`. Without a licence it takes 2 `citizen` points and gives 1 `street` point. Reason: `crime_poaching`. Set in `Config.Reputation` there.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
