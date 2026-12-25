@@ -6,7 +6,7 @@ A player reputation system. Every character has a standing in four tracks (Citiz
 
 - Type **/reputation** to open your standing: points, level, progress to the next level, perks and your latest changes.
 - **Commend** a player standing near you with **/commend <id>** (or hold the target key on them and choose "Commend") to give them a little Citizen reputation. Limits stop farming: 3 people a day, the same person once a day.
-- Honest work earns Citizen reputation: taxi fares, pizza deliveries, towed cars, salvage dives, garbage rounds, revived players, repaired cars, sold homes, licensed hunting (rsg-hunting) and police work (which also counts for the law track) (rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-realestate, rsg-police). Work for a player owned bar earns reputation in the business track (rsg-business).
+- Honest work earns Citizen reputation: taxi fares, pizza deliveries, towed cars, salvage dives, garbage rounds, revived players, repaired cars, sold homes, licensed hunting (rsg-hunting), licensed fishing (rsg-fishing) and police work (which also counts for the law track) (rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-realestate, rsg-police). Work for a player owned bar earns reputation in the business track (rsg-business).
 - Crime raises Street reputation and costs Citizen reputation: stash house raids (rsg-stashhouse), store robberies (rsg-storerobbery), security vans (rsg-securityvan), cars stolen to order (rsg-cartheft), cars taken apart in the chop shop (rsg-chopshop), the casino heist (rsg-casinoheist), the jewel store heist (rsg-jewelheist), the Paleto Bay bank heist (rsg-paletoheist), making drugs (rsg-drugs) selling to street dealers (rsg-streetdealer) and poaching (rsg-hunting).
 - Online time earns a little Citizen reputation. Points slowly drift back towards zero (good names fade if not kept up, bad names are forgotten).
 - Staff: **/repadd**, **/repset**, **/represet** and **/repcheck** (permission `rsg.admin`).
@@ -48,3 +48,6 @@ Messages to the player now use rsg-core's notification system (needs rsg-core 2.
 
 ## 1.2.25: gangs
 Winning a hit for rsg-gangs gives 2 `street` points and takes 2 `citizen` points; winning a takeover gives 5 and takes 5 (`crime_gangs`). Set in `Config.Reputation` there.
+
+## 1.2.26: fishing
+Every 4th fish caught with a licence in rsg-fishing gives 1 `citizen` point, and so does letting a protected fish go. Reason: `job_fishing`. Keeping a protected fish takes 2 `citizen` points and gives 1 `street` point. Reason: `crime_poaching`. Set in `Config.Reputation` there.

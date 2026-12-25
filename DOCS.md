@@ -140,3 +140,6 @@ A finished trip for rsg-importexport gives 2 `citizen` points (`job_importexport
 
 ## 1.2.25: gangs
 Winning a hit for rsg-gangs gives 2 `street` points and takes 2 `citizen` points; winning a takeover gives 5 and takes 5 (`crime_gangs`). Set in `Config.Reputation` there.
+
+## 1.2.26: fishing
+Every 4th fish caught with a licence in rsg-fishing gives 1 `citizen` point, and so does letting a protected fish go. Reason: `job_fishing`. Keeping a protected fish takes 2 `citizen` points and gives 1 `street` point. Reason: `crime_poaching`. Set in `Config.Reputation` there.
