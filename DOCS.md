@@ -137,3 +137,6 @@ A finished trip for rsg-importexport gives 2 `citizen` points (`job_importexport
 
 ## 1.2.24: fixes
 - A key bound to the reputation page no longer opens it while you type on another page.
+
+## 1.2.25: gangs
+Winning a hit for rsg-gangs gives 2 `street` points and takes 2 `citizen` points; winning a takeover gives 5 and takes 5 (`crime_gangs`). Set in `Config.Reputation` there.

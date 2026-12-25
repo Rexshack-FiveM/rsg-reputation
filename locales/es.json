@@ -55,6 +55,7 @@
   "reason_crime_securityvan": "Atraco a un furgón blindado",
   "reason_crime_cartheft": "Robo de coches por encargo",
   "reason_crime_chopshop": "Coche desguazado ilegalmente",
+  "reason_crime_gangs": "Pelea de bandas por territorio",
   "reason_crime_weaponrun": "Furgoneta de armas robada",
   "reason_job_weaponplant": "Armas entregadas para la fábrica",
   "reason_job_importexport": "Entrega para la empresa de importación y exportación",

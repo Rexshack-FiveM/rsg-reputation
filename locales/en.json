@@ -55,6 +55,7 @@
   "reason_crime_securityvan": "Security van robbery",
   "reason_crime_cartheft": "Car theft to order",
   "reason_crime_chopshop": "Car taken apart in the chop shop",
+  "reason_crime_gangs": "Gang fight for territory",
   "reason_crime_weaponrun": "Weapons van robbed",
   "reason_job_weaponplant": "Weapons delivered for the plant",
   "reason_job_importexport": "Delivery for the import and export company",

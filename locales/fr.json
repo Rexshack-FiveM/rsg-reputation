@@ -55,6 +55,7 @@
   "reason_crime_securityvan": "Braquage d'un fourgon blindé",
   "reason_crime_cartheft": "Vol de voiture sur commande",
   "reason_crime_chopshop": "Voiture volée désossée",
+  "reason_crime_gangs": "Combat de gangs pour un territoire",
   "reason_crime_weaponrun": "Fourgon d'armes volé",
   "reason_job_weaponplant": "Armes livrées pour l'usine",
   "reason_job_importexport": "Livraison pour la société d'import-export",

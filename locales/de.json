@@ -55,6 +55,7 @@
   "reason_crime_securityvan": "Überfall auf Geldtransporter",
   "reason_crime_cartheft": "Autodiebstahl auf Bestellung",
   "reason_crime_chopshop": "Auto in der Autoschlachterei zerlegt",
+  "reason_crime_gangs": "Bandenkampf um ein Revier",
   "reason_crime_weaponrun": "Waffentransporter ausgeraubt",
   "reason_job_weaponplant": "Waffen für die Fabrik geliefert",
   "reason_job_importexport": "Lieferung für die Import-Export-Firma",
