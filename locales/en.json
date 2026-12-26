@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Use /repset <id> <track> <points>",
   "rep_admin_done": "%s: %s is now %s (%s)",
   "rep_admin_reset": "%s: reputation reset",
-  "rep_admin_line": "%s: %s points - %s"
+  "rep_admin_line": "%s: %s points - %s",
+  "reason_job_carwash": "Customer's car washed",
+  "reason_crime_carwash": "Dirty money washed",
+  "reason_job_weedshop": "Weed delivered for the shop",
+  "reason_crime_weedshop": "Weed sold without papers",
+  "reason_job_helitours": "Helicopter tour flown"
 }

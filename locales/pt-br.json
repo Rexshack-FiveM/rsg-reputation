@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Use /repset <id> <categoria> <pontos>",
   "rep_admin_done": "%s: %s agora está em %s (%s)",
   "rep_admin_reset": "%s: reputação redefinida",
-  "rep_admin_line": "%s: %s pontos - %s"
+  "rep_admin_line": "%s: %s pontos - %s",
+  "reason_job_carwash": "Carro de cliente lavado",
+  "reason_crime_carwash": "Dinheiro sujo lavado",
+  "reason_job_weedshop": "Entregas para a loja de maconha",
+  "reason_crime_weedshop": "Erva vendida sem papéis",
+  "reason_job_helitours": "Passeio de helicóptero feito"
 }

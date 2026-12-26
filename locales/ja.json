@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "/repset <id> <種類> <ポイント> を使ってください",
   "rep_admin_done": "%s: %s は現在 %s (%s)",
   "rep_admin_reset": "%s: 評判をリセットしました",
-  "rep_admin_line": "%s: %s ポイント - %s"
+  "rep_admin_line": "%s: %s ポイント - %s",
+  "reason_job_carwash": "お客さんの車を洗車",
+  "reason_crime_carwash": "汚れた金を洗浄",
+  "reason_job_weedshop": "大麻ショップの配達",
+  "reason_crime_weedshop": "書類のない大麻を売却",
+  "reason_job_helitours": "遊覧飛行を案内"
 }

@@ -63,3 +63,9 @@ A thief brought to the safehouse with rsg-getaway gives 3 `street` points and ta
 
 ## 1.3.2: newspaper round and forklift jobs
 History texts for `job_newspaper` (rsg-newspaper) and `job_forklift` (rsg-forklift) in all ten languages.
+
+## 1.3.4: weed shop
+A delivery round for rsg-weedshop gives 2 `citizen` points (`job_weedshop`). Selling 20 or more bags without papers there at once gives 1 `street` point and takes 1 `citizen` point (`crime_weedshop`), at most once an hour. Set in `Config.Reputation` there.
+
+## 1.3.5: helicopter tours
+A finished tour for rsg-helitours gives 2 `citizen` points (`job_helitours`). Set in `Config.Reputation` there.

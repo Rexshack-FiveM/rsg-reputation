@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Gebruik /repset <id> <categorie> <punten>",
   "rep_admin_done": "%s: %s staat nu op %s (%s)",
   "rep_admin_reset": "%s: reputatie gereset",
-  "rep_admin_line": "%s: %s punten - %s"
+  "rep_admin_line": "%s: %s punten - %s",
+  "reason_job_carwash": "Auto van een klant gewassen",
+  "reason_crime_carwash": "Zwart geld witgewassen",
+  "reason_job_weedshop": "Wiet bezorgd voor de winkel",
+  "reason_crime_weedshop": "Wiet zonder papieren verkocht",
+  "reason_job_helitours": "Rondvlucht gevlogen"
 }

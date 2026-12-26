@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Benutze /repset <id> <Kategorie> <Punkte>",
   "rep_admin_done": "%s: %s steht jetzt bei %s (%s)",
   "rep_admin_reset": "%s: Ruf zurückgesetzt",
-  "rep_admin_line": "%s: %s Punkte - %s"
+  "rep_admin_line": "%s: %s Punkte - %s",
+  "reason_job_carwash": "Auto eines Kunden gewaschen",
+  "reason_crime_carwash": "Schwarzgeld gewaschen",
+  "reason_job_weedshop": "Gras für den Laden geliefert",
+  "reason_crime_weedshop": "Gras ohne Papiere verkauft",
+  "reason_job_helitours": "Rundflug geflogen"
 }

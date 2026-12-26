@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Χρησιμοποίησε /repset <id> <κατηγορία> <πόντοι>",
   "rep_admin_done": "%s: η κατηγορία %s είναι τώρα %s (%s)",
   "rep_admin_reset": "%s: επαναφορά φήμης",
-  "rep_admin_line": "%s: %s πόντοι - %s"
+  "rep_admin_line": "%s: %s πόντοι - %s",
+  "reason_job_carwash": "Πλύσιμο αυτοκινήτου πελάτη",
+  "reason_crime_carwash": "Ξέπλυμα βρώμικου χρήματος",
+  "reason_job_weedshop": "Παραδόσεις για το κατάστημα κάνναβης",
+  "reason_crime_weedshop": "Πώληση χόρτου χωρίς χαρτιά",
+  "reason_job_helitours": "Ξενάγηση με ελικόπτερο"
 }

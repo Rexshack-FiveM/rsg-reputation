@@ -93,5 +93,10 @@
   "rep_admin_usage_set": "Folosește /repset <id> <categorie> <puncte>",
   "rep_admin_done": "%s: %s este acum la %s (%s)",
   "rep_admin_reset": "%s: reputația a fost resetată",
-  "rep_admin_line": "%s: %s puncte - %s"
+  "rep_admin_line": "%s: %s puncte - %s",
+  "reason_job_carwash": "Mașina unui client spălată",
+  "reason_crime_carwash": "Bani murdari spălați",
+  "reason_job_weedshop": "Livrări pentru magazinul de canabis",
+  "reason_crime_weedshop": "Iarbă vândută fără acte",
+  "reason_job_helitours": "Tur cu elicopterul efectuat"
 }
