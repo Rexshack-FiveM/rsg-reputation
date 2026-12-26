@@ -50,10 +50,13 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | --- | --- | --- |
 | rsg-taxi | 2 per fare or phone booking | `job_taxi` |
 | rsg-pizza | 1 per pizza, 2 extra for a load delivered hot | `job_pizza` |
+| rsg-newspaper | 2 for a round with half of the papers delivered, 4 with all of them | `job_newspaper` |
+| rsg-forklift | 3 per five vans, 1 extra when every van had one kind of goods | `job_forklift` |
 | rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
 | rsg-salvage | 3 per load sold, 1 extra for a full load | `job_salvage` |
 | rsg-garbage | 3 per round, 1 extra when at least 90% was sorted right | `job_garbage` |
 | rsg-medic | 3 per revived player | `job_medic` |
+| rsg-firefighter | 3 per finished call | `job_firefighter` |
 | rsg-mechanic | 3 per player's car or workshop car, 2 per breakdown | `job_mechanic` |
 | rsg-realestate | 3 per home sold or rented out, also to an AI client; 1 per other viewing | `job_realestate` |
 | rsg-police | 3 per callout or player sent to prison, in the `citizen` and `law` tracks | `job_police` |
@@ -143,3 +146,15 @@ Winning a hit for rsg-gangs gives 2 `street` points and takes 2 `citizen` points
 
 ## 1.2.26: fishing
 Every 4th fish caught with a licence in rsg-fishing gives 1 `citizen` point, and so does letting a protected fish go. Reason: `job_fishing`. Keeping a protected fish takes 2 `citizen` points and gives 1 `street` point. Reason: `crime_poaching`. Set in `Config.Reputation` there.
+
+## 1.2.27: Kortz Center heist
+Everybody who is paid for a heist with rsg-kortzheist gets 15 `street` points and loses 15 `citizen` points (`Config.Reputation` there). Reason: `crime_kortzheist`. The leader needs `street` level 1.
+
+## 1.3.0: firefighter job
+History text for `job_firefighter` (rsg-firefighter) in all ten languages.
+
+## 1.3.1: getaway driver
+A thief brought to the safehouse with rsg-getaway gives 3 `street` points and takes 3 `citizen` points; driving a player away from a store robbery gives 1 and takes 1 (`Config.Reputation` and `Config.StoreDriver` there). Reason: `crime_getaway`. Its hot jobs need `street` level 1.
+
+## 1.3.2: newspaper round and forklift jobs
+History texts for `job_newspaper` (rsg-newspaper) and `job_forklift` (rsg-forklift) in all ten languages.
