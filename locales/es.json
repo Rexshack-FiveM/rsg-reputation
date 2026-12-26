@@ -41,6 +41,8 @@
   "reason_job_pizza": "Repartos de pizza",
   "reason_job_newspaper": "Reparto de periódicos",
   "reason_job_forklift": "Trabajo con carretilla",
+  "reason_job_armouredvan": "Entregas en furgón blindado",
+  "reason_job_medcourier": "Entregas de medicinas",
   "reason_job_tow": "Trabajo con la grúa",
   "reason_job_salvage": "Buceo de rescate",
   "reason_job_garbage": "Recogida de basura",

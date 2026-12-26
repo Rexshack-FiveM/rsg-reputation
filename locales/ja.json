@@ -41,6 +41,8 @@
   "reason_job_pizza": "ピザの配達",
   "reason_job_newspaper": "新聞配達",
   "reason_job_forklift": "フォークリフト作業",
+  "reason_job_armouredvan": "現金輸送",
+  "reason_job_medcourier": "薬の配達",
   "reason_job_tow": "レッカーの仕事",
   "reason_job_salvage": "引き揚げダイバーの仕事",
   "reason_job_garbage": "ごみ収集の仕事",

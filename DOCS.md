@@ -52,6 +52,8 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-pizza | 1 per pizza, 2 extra for a load delivered hot | `job_pizza` |
 | rsg-newspaper | 2 for a round with half of the papers delivered, 4 with all of them | `job_newspaper` |
 | rsg-forklift | 3 per five vans, 1 extra when every van had one kind of goods | `job_forklift` |
+| rsg-armouredvan | 1 per delivery, 1 extra for a load that arrived in good condition | `job_armouredvan` |
+| rsg-medcourier | 2 for a load with half of it delivered in time, 4 with all of it | `job_medcourier` |
 | rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
 | rsg-salvage | 3 per load sold, 1 extra for a full load | `job_salvage` |
 | rsg-garbage | 3 per round, 1 extra when at least 90% was sorted right | `job_garbage` |
@@ -167,3 +169,6 @@ A delivery round for rsg-weedshop gives 2 `citizen` points (`job_weedshop`). Sel
 
 ## 1.3.5: helicopter tours
 A finished tour for rsg-helitours gives 2 `citizen` points (`job_helitours`). Set in `Config.Reputation` there.
+
+## 1.3.6: armoured van and medicine courier jobs
+History texts for `job_armouredvan` (rsg-armouredvan) and `job_medcourier` (rsg-medcourier) in all ten languages.

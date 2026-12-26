@@ -41,6 +41,8 @@
   "reason_job_pizza": "Pizzalieferungen",
   "reason_job_newspaper": "Zeitungsrunde",
   "reason_job_forklift": "Staplerfahren",
+  "reason_job_armouredvan": "Geldtransporte",
+  "reason_job_medcourier": "Medikamentenlieferungen",
   "reason_job_tow": "Abschleppdienst",
   "reason_job_salvage": "Bergungstauchen",
   "reason_job_garbage": "Müllabfuhr",
