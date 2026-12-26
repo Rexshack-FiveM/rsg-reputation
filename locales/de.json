@@ -61,6 +61,8 @@
   "reason_crime_securityvan": "Überfall auf Geldtransporter",
   "reason_crime_cartheft": "Autodiebstahl auf Bestellung",
   "reason_crime_getaway": "Fahrt als Fluchtfahrer",
+  "reason_crime_smuggling": "Waffenschmuggel",
+  "reason_crime_race": "Straßenrennen",
   "reason_crime_chopshop": "Auto in der Autoschlachterei zerlegt",
   "reason_crime_gangs": "Bandenkampf um ein Revier",
   "reason_crime_weaponrun": "Waffentransporter ausgeraubt",

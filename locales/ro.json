@@ -61,6 +61,8 @@
   "reason_crime_securityvan": "Jaf la o dubă blindată",
   "reason_crime_cartheft": "Furt de mașini la comandă",
   "reason_crime_getaway": "Condus la evadare",
+  "reason_crime_smuggling": "Contrabandă cu arme",
+  "reason_crime_race": "Cursă stradală",
   "reason_crime_chopshop": "Mașină furată dezmembrată",
   "reason_crime_gangs": "Luptă între bande pentru teritoriu",
   "reason_crime_weaponrun": "Dubă cu arme jefuită",

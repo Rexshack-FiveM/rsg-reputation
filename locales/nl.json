@@ -61,6 +61,8 @@
   "reason_crime_securityvan": "Overval op geldwagen",
   "reason_crime_cartheft": "Autodiefstal op bestelling",
   "reason_crime_getaway": "Rit als vluchtchauffeur",
+  "reason_crime_smuggling": "Wapensmokkel",
+  "reason_crime_race": "Straatrace",
   "reason_crime_chopshop": "Gestolen auto gesloopt",
   "reason_crime_gangs": "Gevecht tussen gangs om gebied",
   "reason_crime_weaponrun": "Wapenbus beroofd",

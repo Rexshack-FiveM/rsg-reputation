@@ -72,3 +72,9 @@ A finished tour for rsg-helitours gives 2 `citizen` points (`job_helitours`). Se
 
 ## 1.3.6: armoured van and medicine courier jobs
 History texts for `job_armouredvan` (rsg-armouredvan) and `job_medcourier` (rsg-medcourier) in all ten languages.
+
+## 1.3.7: weapon smuggling
+Every weapon sold to the buyer of rsg-smuggling gives 1 `street` point and takes 1 `citizen` point (`Config.Reputation` there). Reason: `crime_smuggling`. Its bigger drops need `street` level 1 and 2.
+
+## 1.3.8: street races
+Finishing an illegal street race of rsg-races with two or more racers gives 1 `street` point and takes 1 `citizen` point (`Config.Reputation` there). Reason: `crime_race`. The other races change nothing.

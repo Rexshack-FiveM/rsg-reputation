@@ -61,6 +61,8 @@
   "reason_crime_securityvan": "Ληστεία χρηματαποστολής",
   "reason_crime_cartheft": "Κλοπή αυτοκινήτου κατά παραγγελία",
   "reason_crime_getaway": "Οδήγηση διαφυγής",
+  "reason_crime_smuggling": "Λαθρεμπόριο όπλων",
+  "reason_crime_race": "Αγώνας δρόμου",
   "reason_crime_chopshop": "Διάλυση κλεμμένου αυτοκινήτου",
   "reason_crime_gangs": "Μάχη συμμοριών για περιοχή",
   "reason_crime_weaponrun": "Ληστεία φορτηγού όπλων",
