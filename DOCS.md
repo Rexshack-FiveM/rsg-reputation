@@ -178,3 +178,6 @@ Every weapon sold to the buyer of rsg-smuggling gives 1 `street` point and takes
 
 ## 1.3.8: street races
 Finishing an illegal street race of rsg-races with two or more racers gives 1 `street` point and takes 1 `citizen` point (`Config.Reputation` there). Reason: `crime_race`. The other races change nothing.
+
+## 1.3.9: fix
+The standing and ranking pages no longer show the word "null" when there are no perks or rankings to show.

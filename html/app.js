@@ -92,10 +92,10 @@ function perkRow(p) {
 }
 
 function renderStanding() {
-  body.replaceChildren(
+  body.replaceChildren(...[
     h('div', { class: 'grid' }, S.tracks.map(trackCard)),
     S.perks.length ? h('h3', { text: t('perks') }) : null,
-    h('div', { class: 'perks' }, S.perks.map(perkRow)))
+    h('div', { class: 'perks' }, S.perks.map(perkRow))].filter(Boolean))
 }
 
 function renderHistory() {
@@ -134,7 +134,7 @@ function renderBoard() {
       h('div', { class: 'grow' }, h('div', { text: r.me ? `${r.name} (${t('you')})` : r.name }), h('div', { class: 'when', text: t(r.title) })),
       h('div', { class: 'amt up', text: signed(r.points) })))
   })
-  body.replaceChildren(tracks.length ? pick : null, list)
+  body.replaceChildren(...[tracks.length ? pick : null, list].filter(Boolean))
 }
 
 function setTab(tab) {
