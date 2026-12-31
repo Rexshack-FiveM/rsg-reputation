@@ -81,3 +81,6 @@ Finishing an illegal street race of rsg-races with two or more racers gives 1 `s
 
 ## 1.3.9: fix
 The standing and ranking pages no longer show the word "null" when there are no perks or rankings to show.
+
+## License
+Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
