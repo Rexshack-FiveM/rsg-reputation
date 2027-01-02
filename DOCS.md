@@ -54,6 +54,7 @@ The player jobs give Citizen points when a piece of work is finished and paid. T
 | rsg-forklift | 3 per five vans, 1 extra when every van had one kind of goods | `job_forklift` |
 | rsg-armouredvan | 1 per delivery, 1 extra for a load that arrived in good condition | `job_armouredvan` |
 | rsg-medcourier | 2 for a load with half of it delivered in time, 4 with all of it | `job_medcourier` |
+| rsg-bounty | 3 per target handed over alive, 1 extra when unharmed | `job_bounty` |
 | rsg-tow | 3 per car, 1 extra when towed carefully | `job_tow` |
 | rsg-salvage | 3 per load sold, 1 extra for a full load | `job_salvage` |
 | rsg-garbage | 3 per round, 1 extra when at least 90% was sorted right | `job_garbage` |
@@ -184,3 +185,9 @@ The standing and ranking pages no longer show the word "null" when there are no 
 
 ## 1.3.10: outdoor weed
 Every plant harvested in rsg-outdoorweed gives 1 `street` point and takes 1 `citizen` point (`Config.Reputation` there). Reason: `crime_outdoorweed`.
+
+## 1.3.11: ATM robberies
+Money brought away in rsg-atmrobbery gives 3 `street` points and takes 3 `citizen` points (`Config.Reputation` there). Reason: `crime_atmrobbery`.
+
+## 1.3.12: bounty hunting job
+Targets handed over alive in rsg-bounty give 3 `citizen` points, 1 more when unharmed (`Config.Reputation` there). Reason: `job_bounty`. Dangerous contracts need citizen level 1.

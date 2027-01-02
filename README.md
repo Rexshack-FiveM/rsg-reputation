@@ -6,7 +6,7 @@ A player reputation system. Every character has a standing in four tracks (Citiz
 
 - Type **/reputation** to open your standing: points, level, progress to the next level, perks and your latest changes.
 - **Commend** a player standing near you with **/commend <id>** (or hold the target key on them and choose "Commend") to give them a little Citizen reputation. Limits stop farming: 3 people a day, the same person once a day.
-- Honest work earns Citizen reputation: taxi fares, pizza deliveries, newspaper rounds, forklift work, armoured van and medicine deliveries, towed cars, salvage dives, garbage rounds, revived players, fire department calls, repaired cars, sold homes, licensed hunting (rsg-hunting), licensed fishing (rsg-fishing) and police work (which also counts for the law track) (rsg-taxi, rsg-pizza, rsg-newspaper, rsg-forklift, rsg-armouredvan, rsg-medcourier, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-firefighter, rsg-mechanic, rsg-realestate, rsg-police). Work for a player owned bar earns reputation in the business track (rsg-business).
+- Honest work earns Citizen reputation: taxi fares, pizza deliveries, newspaper rounds, forklift work, armoured van and medicine deliveries, bounties, towed cars, salvage dives, garbage rounds, revived players, fire department calls, repaired cars, sold homes, licensed hunting (rsg-hunting), licensed fishing (rsg-fishing) and police work (which also counts for the law track) (rsg-taxi, rsg-pizza, rsg-newspaper, rsg-forklift, rsg-armouredvan, rsg-medcourier, rsg-bounty, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-firefighter, rsg-mechanic, rsg-realestate, rsg-police). Work for a player owned bar earns reputation in the business track (rsg-business).
 - Crime raises Street reputation and costs Citizen reputation: stash house raids (rsg-stashhouse), store robberies (rsg-storerobbery), security vans (rsg-securityvan), cars stolen to order (rsg-cartheft), cars taken apart in the chop shop (rsg-chopshop), the casino heist (rsg-casinoheist), the jewel store heist (rsg-jewelheist), the Paleto Bay bank heist (rsg-paletoheist), making drugs (rsg-drugs) selling to street dealers (rsg-streetdealer) and poaching (rsg-hunting).
 - Online time earns a little Citizen reputation. Points slowly drift back towards zero (good names fade if not kept up, bad names are forgotten).
 - Staff: **/repadd**, **/repset**, **/represet** and **/repcheck** (permission `rsg.admin`).
@@ -84,6 +84,12 @@ The standing and ranking pages no longer show the word "null" when there are no 
 
 ## 1.3.10: outdoor weed
 Every plant harvested in rsg-outdoorweed gives 1 `street` point and takes 1 `citizen` point (`Config.Reputation` there). Reason: `crime_outdoorweed`.
+
+## 1.3.11: ATM robberies
+Money brought away in rsg-atmrobbery gives 3 `street` points and takes 3 `citizen` points (`Config.Reputation` there). Reason: `crime_atmrobbery`.
+
+## 1.3.12: bounty hunting job
+Targets handed over alive in rsg-bounty give 3 `citizen` points, 1 more when unharmed (`Config.Reputation` there). Reason: `job_bounty`. Dangerous contracts need citizen level 1.
 
 ## License
 Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
